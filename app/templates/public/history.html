@@ -1,0 +1,11 @@
+{% extends 'base.html' %} {% block title %}Sejarah Desa{% endblock %} {% block
+content %}
+<div class="container mt-5">
+  <h1>Sejarah Desa</h1>
+  {% if profile %}
+  <p>{{ profile.history }}</p>
+  {% else %}
+  <p>Informasi sejarah belum tersedia.</p>
+  {% endif %}
+</div>
+{% endblock %}

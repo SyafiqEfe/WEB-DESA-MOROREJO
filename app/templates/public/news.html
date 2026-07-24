@@ -1,0 +1,16 @@
+{% extends 'base.html' %} {% block title %}Berita Desa{% endblock %} {% block
+content %}
+<div class="container mt-5">
+  <h1>Berita Desa</h1>
+  {% for item in news %}
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5>{{ item.title }}</h5>
+      <p>{{ item.summary }}</p>
+    </div>
+  </div>
+  {% else %}
+  <p>Belum ada berita tersedia.</p>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'base.html' %} {% block title %}Dashboard Admin{% endblock %} {%
+block content %}
+<div class="container mt-5">
+  <h1>Dashboard Admin</h1>
+  <div class="row mt-4">
+    <div class="col-md-4">
+      <div class="card text-white bg-primary mb-3">
+        <div class="card-body">
+          <h5 class="card-title">Pengguna</h5>
+          <p class="card-text">{{ users_count }}</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-8">
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">Ringkasan</h5>
+          <p>Gunakan menu admin untuk mengelola konten dan profil desa.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

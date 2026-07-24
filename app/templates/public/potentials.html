@@ -1,0 +1,20 @@
+{% extends 'base.html' %} {% block title %}Potensi Desa{% endblock %} {% block
+content %}
+<div class="container mt-5">
+  <h1>Potensi Desa</h1>
+  <div class="row">
+    {% for potential in potentials %}
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <div class="card-body">
+          <h5>{{ potential.title }}</h5>
+          <p>{{ potential.description }}</p>
+        </div>
+      </div>
+    </div>
+    {% else %}
+    <p>Belum ada potensi desa yang ditambahkan.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

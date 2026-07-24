@@ -1,0 +1,17 @@
+{% extends 'base.html' %} {% block title %}Agenda Desa{% endblock %} {% block
+content %}
+<div class="container mt-5">
+  <h1>Agenda Desa</h1>
+  {% for agenda in agendas %}
+  <div class="card mb-3">
+    <div class="card-body">
+      <h5>{{ agenda.title }}</h5>
+      <p>{{ agenda.description }}</p>
+      <p class="mb-0"><strong>Tanggal:</strong> {{ agenda.date }}</p>
+    </div>
+  </div>
+  {% else %}
+  <p>Belum ada agenda yang dipublikasikan.</p>
+  {% endfor %}
+</div>
+{% endblock %}

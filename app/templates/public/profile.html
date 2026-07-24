@@ -1,0 +1,15 @@
+{% extends 'base.html' %} {% block title %}Profil Desa{% endblock %} {% block
+content %}
+<div class="container mt-5">
+  <h1>Profil Desa</h1>
+  {% if profile %}
+  <p>{{ profile.history }}</p>
+  <h3>Visi</h3>
+  <p>{{ profile.vision }}</p>
+  <h3>Misi</h3>
+  <p>{{ profile.mission }}</p>
+  {% else %}
+  <p>Profil desa belum tersedia.</p>
+  {% endif %}
+</div>
+{% endblock %}

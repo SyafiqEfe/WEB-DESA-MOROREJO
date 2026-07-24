@@ -1,0 +1,33 @@
+{% extends 'base.html' %} {% block title %}Beranda - Desa Mororejo{% endblock %}
+{% block content %}
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-12 mb-4">
+      <h1>Selamat Datang di Desa Mororejo</h1>
+      <p>{{ profile.name if profile else 'Desa Mororejo' }}</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-8">
+      <h2>Berita Terbaru</h2>
+      {% for item in news %}
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5 class="card-title">{{ item.title }}</h5>
+          <p class="card-text">{{ item.summary }}</p>
+          <a href="#" class="btn btn-primary">Baca Selengkapnya</a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="col-lg-4">
+      <h2>Pengumuman</h2>
+      <ul class="list-group">
+        {% for announcement in announcements %}
+        <li class="list-group-item">{{ announcement.title }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>
+{% endblock %}

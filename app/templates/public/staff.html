@@ -1,0 +1,25 @@
+{% extends 'base.html' %} {% block title %}Perangkat Desa{% endblock %} {% block
+content %}
+<div class="container mt-5">
+  <h1>Perangkat Desa</h1>
+  <div class="row">
+    {% for staff in staff_members %}
+    <div class="col-md-4 mb-4">
+      <div class="card h-100">
+        <img
+          src="{{ url_for('static', filename='img/default-user.png') }}"
+          class="card-img-top"
+          alt="{{ staff.name }}"
+        />
+        <div class="card-body">
+          <h5 class="card-title">{{ staff.name }}</h5>
+          <p class="card-text">{{ staff.position }}</p>
+        </div>
+      </div>
+    </div>
+    {% else %}
+    <p>Belum ada data perangkat desa.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

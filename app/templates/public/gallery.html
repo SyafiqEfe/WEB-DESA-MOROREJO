@@ -1,0 +1,25 @@
+{% extends 'base.html' %} {% block title %}Galeri Desa{% endblock %} {% block
+content %}
+<div class="container mt-5">
+  <h1>Galeri Desa</h1>
+  <div class="row">
+    {% for item in gallery_items %}
+    <div class="col-md-4 mb-4">
+      <div class="card">
+        <img
+          src="{{ url_for('static', filename='img/default-image.png') }}"
+          class="card-img-top"
+          alt="{{ item.title }}"
+        />
+        <div class="card-body">
+          <h5 class="card-title">{{ item.title }}</h5>
+          <p class="card-text">{{ item.description }}</p>
+        </div>
+      </div>
+    </div>
+    {% else %}
+    <p>Belum ada galeri tersedia.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

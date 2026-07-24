@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+instance/
+.env
+logs/
+*.log
+*.sqlite
+venv/
+.env.example
+migrations/versions/*.pyc
